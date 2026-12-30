@@ -16,3 +16,11 @@ Shell aliases, editor settings, and workspace notes
 - Document experiments
 
 *Logged on 2026-12-26 (round 2).*
+
+## What I'm working on
+
+- Building small, practical scripts
+- Learning from open source code
+- Keeping notes on tools I use
+
+*Logged on 2026-12-30 (round 5).*
